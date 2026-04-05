@@ -1,0 +1,17 @@
+[theme]
+base                     = "dark"
+baseFontSize             = 15
+backgroundColor          = "#080808"
+secondaryBackgroundColor = "#101012"
+primaryColor             = "#7eb8d4"
+textColor                = "#dde3e8"
+borderColor              = "#1e1e22"
+showWidgetBorder         = true
+showSidebarBorder        = false
+
+[theme.sidebar]
+backgroundColor          = "#0a0a0c"
+secondaryBackgroundColor = "#111114"
+textColor                = "#b0bec5"
+primaryColor             = "#7eb8d4"
+showWidgetBorder         = false

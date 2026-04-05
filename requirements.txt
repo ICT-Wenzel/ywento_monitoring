@@ -1,0 +1,5 @@
+supabase
+streamlit
+gotrue
+pandas
+dotenv
